@@ -1,94 +1,48 @@
 # Hamim Shabbir Halim
 
-**Location:** Selden, New York  
-**Email:** hamimshabbir@gmail.com  
-**Phone:** +1-347-956-1197  
-**LinkedIn:** https://www.linkedin.com/in/hamim-shabbir-halim/  
-**GitHub:** http://github.com/Hamim-Susmit  
+**Data Analyst | Business Intelligence | M.S. Data Science**
 
----
+New York, USA · [LinkedIn](https://www.linkedin.com/in/hamim-shabbir-halim/)
 
-## Professional Summary
-Data Science graduate who drives data-informed decisions through analytics, machine learning, and business intelligence. Experienced in building ETL pipelines, developing predictive models, and delivering dashboards that translate complex data into actionable insights. Proven ability to analyze large datasets, optimize processes, and communicate results to diverse stakeholders.
+I work on operational analytics, KPI reporting, data quality and business intelligence. I focus on turning raw datasets into reproducible SQL models, dashboards and decision-support reports, with predictive models evaluated against meaningful baselines.
 
----
+## Featured analytics projects
 
-## Technical Skills
+| Project | Business question | Evidence and tools |
+| --- | --- | --- |
+| [NYC Taxi Intelligence Platform](https://github.com/Hamim-Susmit/nyc-taxi-pipeline) | Where and when is taxi demand highest, and how well can next-day demand be forecast? | 39,712,988 accepted 2024 trips; December holdout MAE 48.6% lower than the prior-week baseline. Python, SQL, DuckDB, dbt, Airflow, PostgreSQL, Power BI project. [Methodology](https://github.com/Hamim-Susmit/nyc-taxi-pipeline/tree/main/annual) · [Dashboard](https://nyc-taxi-intelligence-2024.ishan-ahmed.chatgpt.site) |
+| [Retail Intelligence Platform](https://github.com/Hamim-Susmit/retail-intelligence-platform) | Which products, markets and customers deserve further investigation? | UK Online Retail II replay processed 1,067,371 transaction lines; dashboard reconciled 29,850 purchase orders at the documented cutoff. SQL, PostgreSQL, pandas, Streamlit, Excel exports, RFM segmentation and temporal model evaluation. Separate Olist marketplace analytics. [Metrics](https://github.com/Hamim-Susmit/retail-intelligence-platform/blob/main/docs/metrics.json) |
+| [Peak Membership & Operations Analytics](https://github.com/Hamim-Susmit/gym-membership-platform) | How can a multi-location gym monitor attendance, sales, capacity and retention? | Executive KPI dashboards, branch comparisons, receipt exports and offline forecasting and retention experiments. SQLite, PostgreSQL, Python and Node.js. [Analytics methodology](https://github.com/Hamim-Susmit/gym-membership-platform/tree/main/peak/analytics) |
 
-**Programming & Querying:** Python (Pandas, NumPy), SQL, R  
-**Web & Scripting:** JavaScript, HTML, CSS  
-**Data Visualization & BI:** Tableau, Power BI, Excel dashboards, KPI tracking  
-**Analytics:** Data analysis, trend analysis, anomaly detection, statistical analysis  
-**Machine Learning:** Scikit-learn, PyTorch, TensorFlow  
-**Data Engineering:** ETL pipelines, Kafka, RabbitMQ  
-**Databases:** MySQL, relational modeling  
-**Tools:** GitHub, Docker, Google Cloud  
+Taxi and retail figures are documented historical dataset results, not employer outcomes. The Peak benchmark uses synthetic data; it does not establish performance at operating gyms. Retail retention scenarios are simulations rather than measured campaign returns.
 
----
+## Experience
 
-## Projects
+**Data Analyst Consultant — Connexsion, Inc.** | June 2026–Present  
+Operational and business data analysis, management reporting, KPI dashboards, data reconciliation, reporting automation and analytical documentation.
 
-### Brain Tumor Segmentation (3D Medical Imaging)
-- Engineered a 3D MRI tumor segmentation pipeline using PyTorch and MONAI, processing 100+ volumetric scans  
-- Transformed multi-modal MRI data (T1, T2, FLAIR), handling millions of 3D voxels per scan  
-- Implemented U-Net, nnUNet, and Swin-UNETR models, improving performance by ~12–18%  
-- Evaluated models using Dice Score, HD95, and ASD, achieving ~0.85+ Dice coefficient  
-- Optimized preprocessing pipelines, reducing training time by 20%+  
+**Data Management Intern — Mukti Electric House** | September–December 2022  
+Processed and maintained 360,000+ operational records across purchasing, sales and inventory; supported Excel reporting, data validation and reconciliation.
 
-### Phishing Detection System
-- Built a BERT-based classification model achieving 95% accuracy across 50,000+ samples  
-- Designed ETL pipelines using Kafka and RabbitMQ, processing ~1K+ events/sec (simulated)  
-- Analyzed unstructured datasets, improving detection precision by ~15%  
-- Documented system architecture, improving reproducibility and reducing debugging time  
+**Assistant Technical Engineer — Monarch Engineers** | July 2019–March 2023  
+Coordinated engineering project reporting, technical documentation, workflow review and cross-functional communication.
 
-### Business Intelligence & Data Analysis Projects
-- Developed dashboards in Tableau, Power BI, and Excel tracking 10+ KPIs  
-- Analyzed datasets with 10K–100K+ records to identify trends and performance gaps  
-- Delivered insights that improved outcomes by 15–20%  
-- Automated reporting workflows, reducing manual effort by ~25%  
+## Technical skills
 
-### Movie Database System
-- Designed and implemented a relational MySQL database  
-- Optimized SQL queries, reducing execution time by 30%  
-- Built a Python interface to improve accessibility for non-technical users  
-- Developed a lightweight front-end using JavaScript, HTML, and CSS to enable dynamic data queries  
-
-### Intelligent Parking System (Undergraduate Research)
-- Analyzed sensor and image data to improve parking utilization  
-- Applied machine learning techniques to optimize system performance  
-
----
-
-## Relevant Experience
-
-### Data Management Intern  
-**Mukti Electric House — Dhaka, Bangladesh**  
-*September 2022 – December 2022*  
-- Processed and digitized 360,000+ invoices, improving data accessibility and enabling 15% faster business operations  
-- Collected, organized, and analyzed sales and purchase datasets to identify trends and improve shop performance by 25%  
-- Automated inventory data workflows, reducing stock discrepancies by 20%  
-- Maintained accurate documentation of data processes to support operational transparency  
-
-### Assistant Technical Engineer  
-**Monarch Engineers — Dhaka, Bangladesh**  
-*July 2019 – March 2023*  
-- Analyzed operational records and workflows to streamline customer and supplier data management, increasing efficiency by 30%  
-- Diagnosed and resolved technical issues, improving client satisfaction by 20%  
-- Collaborated with cross-functional teams to deliver projects with a 95% on-time completion rate  
-
----
+- **Analytics:** SQL, Python (pandas, NumPy), Excel, EDA, KPI design, trend analysis, data quality and reconciliation
+- **Business intelligence:** Power BI, Tableau, Streamlit, dashboard development and reporting
+- **Data pipelines:** PostgreSQL, MySQL, DuckDB, dbt, Airflow, ETL, relational data modeling
+- **Applied machine learning:** scikit-learn, classification, regression, forecasting, customer segmentation, temporal holdout evaluation
+- **Engineering tools:** Git, GitHub, Docker, Jupyter
 
 ## Education
 
-**Stony Brook University — Stony Brook, NY**  
-Master of Science in Data Science  
-*August 2023 – December 2025 (Expected)*  
+- **M.S. Data Science**, Stony Brook University — December 2025
+- **B.S. Computer Science & Engineering**, BRAC University
 
----
+## Additional technical projects
 
-## Certifications
-- Introduction to HTML5 – Coursera, University of Michigan (June 2020)  
-- The Non-Technical Skills of Effective Data Scientists – LinkedIn Learning (September 2024)  
-- Learning Excel: Data Analysis – LinkedIn Learning (October 2024)  
-- Learning Data Analytics: Foundations – LinkedIn Learning (October 2024)  
-- Learning Data Analytics Part 2 – LinkedIn Learning (October 2024)  
+- [DocMind — Personal RAG & OCR](https://github.com/Hamim-Susmit/personal-rag-ocr): local document indexing, OCR, search and evidence-linked question answering.
+- [Area Place Finder](https://github.com/Hamim-Susmit/Area-Place-Finder): geospatial place discovery using OpenStreetMap data, geocoding and API caching.
+
+I am interested in Data Analyst, BI Analyst, Reporting Analyst and Operations Analyst roles. Connect with me on [LinkedIn](https://www.linkedin.com/in/hamim-shabbir-halim/).
