@@ -5,6 +5,18 @@
 
 At Connexsion, I reconcile sales and financial records across systems and build recurring reports for management. I use SQL, Excel, Power BI and Tableau to track operating performance and investigate discrepancies.
 
+## Technical skills and tools
+
+| Area | Tools and techniques |
+| --- | --- |
+| Reporting and dashboards | Power BI, Tableau, Excel (PivotTables, XLOOKUP), Streamlit |
+| SQL and databases | SQL, PostgreSQL, MySQL, DuckDB, SQLite |
+| Programming and analysis | Python (pandas, NumPy, SciPy), R, exploratory data analysis |
+| Data pipelines | dbt, Apache Airflow, ETL, data modeling, validation and reconciliation |
+| Predictive analytics | scikit-learn, regression, classification, demand forecasting, customer segmentation |
+| Geospatial analysis | QGIS, PostGIS, GeoPandas, GeoJSON |
+| Development and cloud | Git, GitHub, Docker, Jupyter Notebook, Google Cloud Platform |
+
 ## Selected analytics projects
 
 ### [U.S. County Broadband Atlas](https://github.com/Hamim-Susmit/digital-divide-dashboard)
