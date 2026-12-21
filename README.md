@@ -1,48 +1,41 @@
 # Hamim Shabbir Halim
 
-**Data Analyst | Business Intelligence | M.S. Data Science**
+**Data Analyst · Business Intelligence** &nbsp; | &nbsp; New York, USA &nbsp; | &nbsp; [LinkedIn](https://www.linkedin.com/in/hamim-shabbir-halim/)
 
-New York, USA · [LinkedIn](https://www.linkedin.com/in/hamim-shabbir-halim/)
+I build SQL reports and dashboards for operations teams. At Connexsion, I reconcile sales and financial data across systems and automate recurring management reports.
 
-I work on operational analytics, KPI reporting, data quality and business intelligence. I focus on turning raw datasets into reproducible SQL models, dashboards and decision-support reports, with predictive models evaluated against meaningful baselines.
+**Tools I use** · SQL, Python (pandas, scikit-learn), Excel, Power BI, Tableau, PostgreSQL, DuckDB, dbt
 
-## Featured analytics projects
+## Selected analytics projects
 
-| Project | Business question | Evidence and tools |
-| --- | --- | --- |
-| [NYC Taxi Intelligence Platform](https://github.com/Hamim-Susmit/nyc-taxi-pipeline) | Where and when is taxi demand highest, and how well can next-day demand be forecast? | 39,712,988 accepted 2024 trips; December holdout MAE 48.6% lower than the prior-week baseline. Python, SQL, DuckDB, dbt, Airflow, PostgreSQL, Power BI project. [Methodology](https://github.com/Hamim-Susmit/nyc-taxi-pipeline/tree/main/annual) · [Dashboard](https://nyc-taxi-intelligence-2024.ishan-ahmed.chatgpt.site) |
-| [Retail Intelligence Platform](https://github.com/Hamim-Susmit/retail-intelligence-platform) | Which products, markets and customers deserve further investigation? | UK Online Retail II replay processed 1,067,371 transaction lines; dashboard reconciled 29,850 purchase orders at the documented cutoff. SQL, PostgreSQL, pandas, Streamlit, Excel exports, RFM segmentation and temporal model evaluation. Separate Olist marketplace analytics. [Metrics](https://github.com/Hamim-Susmit/retail-intelligence-platform/blob/main/docs/metrics.json) |
-| [Peak Membership & Operations Analytics](https://github.com/Hamim-Susmit/gym-membership-platform) | How can a multi-location gym monitor attendance, sales, capacity and retention? | Executive KPI dashboards, branch comparisons, receipt exports and offline forecasting and retention experiments. SQLite, PostgreSQL, Python and Node.js. [Analytics methodology](https://github.com/Hamim-Susmit/gym-membership-platform/tree/main/peak/analytics) |
+### [NYC taxi demand forecasting](https://github.com/Hamim-Susmit/nyc-taxi-pipeline)
 
-Taxi and retail figures are documented historical dataset results, not employer outcomes. The Peak benchmark uses synthetic data; it does not establish performance at operating gyms. Retail retention scenarios are simulations rather than measured campaign returns.
+Can a next-day forecast beat last week’s pickup count? I analyzed **39.7 million yellow taxi trips** from 2024. On the 31 days held out in December, my model reduced mean absolute error by **48.6%** compared with using the previous week’s count for the same weekday.
+
+[Forecast chart](https://github.com/Hamim-Susmit/nyc-taxi-pipeline/blob/main/docs/forecast.png) · [Interactive dashboard](https://nyc-taxi-intelligence-2024.ishan-ahmed.chatgpt.site) · [Data pipeline and evaluation](https://github.com/Hamim-Susmit/nyc-taxi-pipeline/blob/main/annual/README.md)
+
+### [Retail sales and customer retention](https://github.com/Hamim-Susmit/retail-intelligence-platform)
+
+I reconciled **29,850 purchase orders** worth **£14.07 million** in gross purchases through August 2011 using the UK Online Retail II dataset. Of the 5,249 customers in the September cohort, **57.3%** made no purchase in the next 90 days.
+
+[Sales dashboard](https://github.com/Hamim-Susmit/retail-intelligence-platform/blob/main/docs/overview.png) · [Calculated metrics](https://github.com/Hamim-Susmit/retail-intelligence-platform/blob/main/docs/metrics.json)
+
+### [Peak Athletic Club operations](https://github.com/Hamim-Susmit/gym-membership-platform)
+
+I built a dashboard for comparing attendance, sales and retention across gym locations. It separates subscription revenue estimates from recorded payments and shows how a member transfer can affect branch churn. The demo uses synthetic data.
+
+[Owner dashboard](https://github.com/Hamim-Susmit/gym-membership-platform/blob/main/docs/images/peak-owner-overview.png) · [KPI definitions and model evaluation](https://github.com/Hamim-Susmit/gym-membership-platform#analytics-and-model-evaluation)
 
 ## Experience
 
-**Data Analyst Consultant — Connexsion, Inc.** | June 2026–Present  
-Operational and business data analysis, management reporting, KPI dashboards, data reconciliation, reporting automation and analytical documentation.
-
-**Data Management Intern — Mukti Electric House** | September–December 2022  
-Processed and maintained 360,000+ operational records across purchasing, sales and inventory; supported Excel reporting, data validation and reconciliation.
-
-**Assistant Technical Engineer — Monarch Engineers** | July 2019–March 2023  
-Coordinated engineering project reporting, technical documentation, workflow review and cross-functional communication.
-
-## Technical skills
-
-- **Analytics:** SQL, Python (pandas, NumPy), Excel, EDA, KPI design, trend analysis, data quality and reconciliation
-- **Business intelligence:** Power BI, Tableau, Streamlit, dashboard development and reporting
-- **Data pipelines:** PostgreSQL, MySQL, DuckDB, dbt, Airflow, ETL, relational data modeling
-- **Applied machine learning:** scikit-learn, classification, regression, forecasting, customer segmentation, temporal holdout evaluation
-- **Engineering tools:** Git, GitHub, Docker, Jupyter
+- **Data Analyst Consultant · Connexsion, Inc.** (June 2026–present)  
+  Build KPI dashboards and recurring reports with SQL, Excel, Power BI and Tableau.
+- **Data Management Intern · Mukti Electric House** (September–December 2022)  
+  Maintained and validated 360,000+ purchasing, sales and inventory records for Excel reporting.
+- **Assistant Technical Engineer · Monarch Engineers** (July 2019–March 2023)  
+  Coordinated project reporting and technical documentation across engineering teams.
 
 ## Education
 
-- **M.S. Data Science**, Stony Brook University — December 2025
-- **B.S. Computer Science & Engineering**, BRAC University
-
-## Additional technical projects
-
-- [DocMind — Personal RAG & OCR](https://github.com/Hamim-Susmit/personal-rag-ocr): local document indexing, OCR, search and evidence-linked question answering.
-- [Area Place Finder](https://github.com/Hamim-Susmit/Area-Place-Finder): geospatial place discovery using OpenStreetMap data, geocoding and API caching.
-
-I am interested in Data Analyst, BI Analyst, Reporting Analyst and Operations Analyst roles. Connect with me on [LinkedIn](https://www.linkedin.com/in/hamim-shabbir-halim/).
+- **M.S. in Data Science** · Stony Brook University · December 2025
+- **B.S. in Computer Science & Engineering** · BRAC University · December 2022
