@@ -1,30 +1,33 @@
 # Hamim Shabbir Halim
 
-**Data Analyst · Business Intelligence** &nbsp; | &nbsp; New York, USA &nbsp; | &nbsp; [LinkedIn](https://www.linkedin.com/in/hamim-shabbir-halim/)
+**Data Analyst · Business Intelligence · New York**  
+[LinkedIn](https://www.linkedin.com/in/hamim-shabbir-halim/) · [Interactive broadband map](https://hamim-susmit.github.io/digital-divide-dashboard/atlas/) · [NYC taxi dashboard](https://nyc-taxi-intelligence-2024.ishan-ahmed.chatgpt.site)
 
-I build SQL reports and dashboards for operations teams. At Connexsion, I reconcile sales and financial data across systems and automate recurring management reports.
-
-**Tools I use** · SQL, Python (pandas, scikit-learn), Excel, Power BI, Tableau, PostgreSQL, DuckDB, dbt
+At Connexsion, I reconcile sales and financial records across systems and build recurring reports for management. I use SQL, Excel, Power BI and Tableau to track operating performance and investigate discrepancies.
 
 ## Selected analytics projects
 
-### [NYC taxi demand forecasting](https://github.com/Hamim-Susmit/nyc-taxi-pipeline)
+### [U.S. County Broadband Atlas](https://github.com/Hamim-Susmit/digital-divide-dashboard)
 
-Can a next-day forecast beat last week’s pickup count? I analyzed **39.7 million yellow taxi trips** from 2024. On the 31 days held out in December, my model reduced mean absolute error by **48.6%** compared with using the previous week’s count for the same weekday.
+**Which 50 counties should an outreach team investigate first?** I compared Census estimates for 3,144 counties and equivalents. Ranking by low subscription rates highlighted 40 mostly rural counties. Prioritizing household counts instead highlighted 15 mostly rural counties but included **4.64 times as many households without broadband**. These are screening scenarios, not measured outreach results.
 
-[Forecast chart](https://github.com/Hamim-Susmit/nyc-taxi-pipeline/blob/main/docs/forecast.png) · [Interactive dashboard](https://nyc-taxi-intelligence-2024.ishan-ahmed.chatgpt.site) · [Data pipeline and evaluation](https://github.com/Hamim-Susmit/nyc-taxi-pipeline/blob/main/annual/README.md)
+[Explore the map](https://hamim-susmit.github.io/digital-divide-dashboard/atlas/) · [Methods and limitations](https://github.com/Hamim-Susmit/digital-divide-dashboard/blob/main/docs/county-methods.md) · Python, PostGIS, QGIS, Power BI
 
 ### [Retail sales and customer retention](https://github.com/Hamim-Susmit/retail-intelligence-platform)
 
-I reconciled **29,850 purchase orders** worth **£14.07 million** in gross purchases through August 2011 using the UK Online Retail II dataset. Of the 5,249 customers in the September cohort, **57.3%** made no purchase in the next 90 days.
+**How many customers stopped buying?** I analyzed 1.07 million UK retail transaction lines and reconciled 29,850 orders worth £14.07 million through August 2011. Of 5,249 customers in the September cohort, **57.3% made no purchase in the next 90 days**. I then simulated how to distribute a £500 retention budget across 166 customers.
 
-[Sales dashboard](https://github.com/Hamim-Susmit/retail-intelligence-platform/blob/main/docs/overview.png) · [Calculated metrics](https://github.com/Hamim-Susmit/retail-intelligence-platform/blob/main/docs/metrics.json)
+[Sales dashboard](https://github.com/Hamim-Susmit/retail-intelligence-platform/blob/main/docs/overview.png) · [Calculated metrics](https://github.com/Hamim-Susmit/retail-intelligence-platform/blob/main/docs/metrics.json) · PostgreSQL, pandas, Streamlit
+
+### [NYC taxi demand forecasting](https://github.com/Hamim-Susmit/nyc-taxi-pipeline)
+
+**How well does last week predict tomorrow’s demand?** I analyzed 39.7 million yellow taxi trips in 2024 and tested daily forecasts on all 31 days in December. The model cut mean absolute error by **48.6%** compared with using the same weekday one week earlier.
+
+[Forecast chart](https://github.com/Hamim-Susmit/nyc-taxi-pipeline/blob/main/docs/forecast.png) · [Pipeline and evaluation](https://github.com/Hamim-Susmit/nyc-taxi-pipeline/blob/main/annual/README.md) · Python, DuckDB, dbt, Power BI
 
 ### [Peak Athletic Club operations](https://github.com/Hamim-Susmit/gym-membership-platform)
 
-I built a dashboard for comparing attendance, sales and retention across gym locations. It separates subscription revenue estimates from recorded payments and shows how a member transfer can affect branch churn. The demo uses synthetic data.
-
-[Owner dashboard](https://github.com/Hamim-Susmit/gym-membership-platform/blob/main/docs/images/peak-owner-overview.png) · [KPI definitions and model evaluation](https://github.com/Hamim-Susmit/gym-membership-platform#analytics-and-model-evaluation)
+I built a [branch dashboard](https://github.com/Hamim-Susmit/gym-membership-platform/blob/main/docs/images/peak-owner-overview.png) to compare attendance, sales and retention. It separates estimated subscription revenue from recorded payments and shows how transfers affect branch churn. The demo uses synthetic data.
 
 ## Experience
 
